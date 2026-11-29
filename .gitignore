@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+AGENTS.md
+sources/
+backend/.venv/
+backend/smartstock.db
+backend/.env
+backend/server.log
+backend/server-error.log
+frontend/node_modules/
+frontend/dist/
+frontend/dev-server.log
+frontend/dev-server-error.log
